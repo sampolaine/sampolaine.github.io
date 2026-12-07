@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Taj8Rj/2D2XjM2rTBRVqq3G4PNOpZesJNdaJs0EtOKw='; style-src 'sha256-JKqgK2lwFYo0vR8bSNCtHKaipbEMVYKdw/YpjOGQvYE='; img-src 'self'; manifest-src 'self'; font-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-2c5p9PEjHipDHjziiZHKxphuj36BR2sWIbgkdZ3BWC4='; style-src 'sha256-prjUtEwwEkzw2WJkKyEBz/vlvijP3aqBj0KXsq5I1HQ='; img-src 'self' https://sampolaine.goatcounter.com; manifest-src 'self'; font-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F6F3EA" media="(prefers-color-scheme: light)">
@@ -90,6 +90,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
 .go { width: 20px; height: 20px; fill: none; stroke: var(--ink-3); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 [dir="rtl"] .go { transform: scaleX(-1); }
 .note { margin: 8px 4px 0; font-size: 14px; color: var(--ink-3); }
+.foot { margin: 28px 4px 0; font-size: 14px; color: var(--ink-3); }
 @media (max-width: 359px) { h1 { font-size: 28px; } .card { grid-template-columns: 40px 1fr 16px; gap: 12px; padding: 14px; } .mark { width: 40px; height: 40px; } }
 </style>
 </head>
@@ -134,6 +135,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
       <p class="note" id="kodokan" data-t="kodokan">The videos are Kodokan's own, embedded from YouTube. I'm not affiliated with Kodokan.</p>
     </li>
   </ul>
+  <p class="foot" data-t="count">Visits are counted with GoatCounter: no cookies, no personal data.</p>
 </main>
 <script>(function () {
   'use strict';
@@ -154,6 +156,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
       vcc: 'Compare two of your own videos side by side; they never leave your phone.',
       vyo: "Belt-grading flashcards with Kodokan's official videos.",
       kodokan: "The videos are Kodokan's own, embedded from YouTube. I'm not affiliated with Kodokan.",
+      count: 'Visits are counted with GoatCounter: no cookies, no personal data.',
     },
     fi: {
       title: 'Sampo Laine: ilmaisia työkaluja judoon ja valmennukseen',
@@ -164,6 +167,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
       vcc: 'Vertaa kahta omaa videotasi vierekkäin. Videot pysyvät puhelimessasi.',
       vyo: 'Vyökokeen tekniikat muistikortteina Kodokanin virallisin videoin.',
       kodokan: 'Videot ovat Kodokanin omia, ja ne toistetaan YouTubesta. En ole sidoksissa Kodokaniin.',
+      count: 'Käynnit lasketaan GoatCounterilla: ei evästeitä, ei henkilötietoja.',
     },
     sv: {
       title: 'Sampo Laine: gratis verktyg för judo och idrottsträning',
@@ -174,6 +178,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
       vcc: 'Jämför två av dina egna videor sida vid sida. De lämnar aldrig din telefon.',
       vyo: 'Övningskort inför bältesgradering, med Kodokans officiella videor.',
       kodokan: 'Videorna är Kodokans egna och bäddas in från YouTube. Jag har ingen koppling till Kodokan.',
+      count: 'Besök räknas med GoatCounter: inga kakor, inga personuppgifter.',
     },
     et: {
       title: 'Sampo Laine: tasuta tööriistad judo ja spordi treenimiseks',
@@ -184,6 +189,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
       vcc: 'Võrdle kahte oma videot kõrvuti. Need ei lahku kunagi sinu telefonist.',
       vyo: 'Vööeksami õppekaardid Kodokani ametlike videotega.',
       kodokan: 'Videod kuuluvad Kodokanile ja on manustatud YouTube’ist. Ma ei ole Kodokaniga seotud.',
+      count: 'Külastusi loendab GoatCounter: ei küpsiseid ega isikuandmeid.',
     },
     ru: {
       title: 'Сампо Лайне: бесплатные инструменты для дзюдо и спортивных тренировок',
@@ -194,6 +200,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
       vcc: 'Сравнивайте два своих видео рядом. Они никогда не покидают ваш телефон.',
       vyo: 'Карточки для аттестации на пояс с официальными видео Кодокана.',
       kodokan: 'Видео принадлежат Кодокану и встроены с YouTube. Я не связан с Кодоканом.',
+      count: 'Посещения считаются через GoatCounter: без cookie и личных данных.',
     },
     fr: {
       title: 'Sampo Laine\u00a0: outils gratuits pour le judo et l’entraînement sportif',
@@ -204,6 +211,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
       vcc: 'Comparez deux de vos vidéos côte à côte. Elles ne quittent jamais votre téléphone.',
       vyo: 'Fiches de révision pour le passage de grade, avec les vidéos officielles du Kodokan.',
       kodokan: 'Les vidéos appartiennent au Kodokan et sont intégrées depuis YouTube. Je n’ai aucun lien avec le Kodokan.',
+      count: 'Les visites sont comptées avec GoatCounter\u00a0: sans cookies ni données personnelles.',
     },
     ar: {
       title: 'سامبو لاينه: أدوات مجانية للجودو والتدريب الرياضي',
@@ -214,6 +222,7 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
       vcc: 'قارن بين مقطعَي فيديو من تصويرك جنبًا إلى جنب. لا يغادران هاتفك أبدًا.',
       vyo: 'بطاقات تعليمية لاختبارات الأحزمة مع فيديوهات كودوكان الرسمية.',
       kodokan: 'الفيديوهات ملك لكودوكان ومضمَّنة من يوتيوب. لا تربطني أي صلة بكودوكان.',
+      count: 'تُحصى الزيارات عبر GoatCounter: بلا ملفات تعريف ارتباط ولا بيانات شخصية.',
     },
   };
   if (typeof module !== 'undefined') { module.exports = { LANGS, RTL, NAMES, STRINGS }; return; }
@@ -257,7 +266,32 @@ h1 { flex: 1; min-width: 0; margin: 0; font: 700 32px/1.15 Gabarito, Inter, syst
     linkedin.href = LINKEDIN_URL;
     links.hidden = false;
   }
-  apply(first());
+  const lang = first();
+  apply(lang);
+
+  // Visits (T1278, 2026-12-07): one count per open of this page, at GoatCounter (cookieless, no ids). Our own lines,
+  // not GoatCounter's count.js: an image request to its documented count endpoint, the same GET its no-JavaScript
+  // pixel makes. Sent: the path '/', the page's language as the title, the referrer and the screen size; nothing
+  // else. Not sent offline, from localhost or a file (tests set window.__sampolaineCountTest to allow a loopback
+  // host), nor twice in one tab (a reload, or coming back from an app). The site code is GOATCOUNTER; the CSP's
+  // img-src names the same host (and nothing else changed there). A failure shows nothing.
+  const GOATCOUNTER = 'sampolaine';
+  let countImg = null; // held, so the request isn't dropped with an unreferenced image
+  try {
+    const host = location.hostname;
+    const local = host === 'localhost' || /\.localhost$/.test(host) || /^127\./.test(host) || host === '[::1]' || host === '::1' || host === '0.0.0.0' || host === '';
+    const KEY = 'sampolaine-counted';
+    let seen = false;
+    try { seen = !!sessionStorage.getItem(KEY); } catch (e) { /* no storage: count this open */ }
+    if (navigator.onLine !== false && /^https?:$/.test(location.protocol) && (!local || window.__sampolaineCountTest === true) && !seen) {
+      try { sessionStorage.setItem(KEY, '1'); } catch (e) { /* no storage */ }
+      const enc = encodeURIComponent, dpr = window.devicePixelRatio || 1;
+      const img = countImg = new Image();
+      img.onload = img.onerror = () => { img.onload = img.onerror = null; countImg = null; };
+      img.src = 'https://' + GOATCOUNTER + '.goatcounter.com/count?p=' + enc('/') + '&t=' + enc(lang) + '&r=' + enc(document.referrer || '') +
+        '&s=' + enc([screen.width, screen.height, dpr].join(',')) + '&rnd=' + Math.random().toString(36).slice(2);
+    }
+  } catch (e) { /* counting never breaks the page */ }
 })();
 </script>
 </body>
